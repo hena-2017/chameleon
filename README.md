@@ -10,7 +10,16 @@ An early prototype of a security tool that changes its shape and hides. It is **
 ## Requirements
 Python 3.9 or newer and OpenSSL. Bandit is optional (`pip install bandit`).
 
-## Try it
+## Test it
+Please use fake data only.
+
+1. Choose **Code > Download ZIP** on this page and unzip it.
+2. In that folder, run `python chameleon.py test` (`python3` on Mac and Linux).
+3. Report problems under **Issues**, without posting any passwords or keys.
+
+You need Python 3.9+ and OpenSSL.
+
+## All commands
     python chameleon.py test                  # shield self-test
     python chameleon.py score                 # practice weakness samples
     python chameleon.py app.py [--fix]        # check an app, start the shield if clean
